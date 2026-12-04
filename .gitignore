@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# daily-catchup: 成果物はリポジトリではなく Cloudflare R2 に置く (scripts/r2.py)
+outputs/
+
+# daily-catchup: 各 API の公式ドキュメントの写し。scripts/setup.sh が取得するのでコミットしない
+docs/
